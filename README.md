@@ -196,4 +196,3 @@ app.use(serveContent(path.join(__dirname, 'public'), {
 ## License
 
 [MIT](LICENSE)
-
