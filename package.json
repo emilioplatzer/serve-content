@@ -22,12 +22,12 @@
     "best-globals": "^2.2.3",
     "mime": "^4.1.2",
     "mime-types": "^3.0.2",
-    "mini-tools": "^1.13.14"
+    "mini-tools": "^1.13.16"
   },
   "devDependencies": {
     "mocha": "^12.0.3",
     "nyc": "^18.0.0",
-    "qa-control": "^0.15.3",
+    "qa-control": "^1.0.0",
     "supertest": "^7.3.2",
     "@types/serve-static": "^2.2.0"
   },
